@@ -240,6 +240,22 @@ and proves the result.
 - **Credits:** [cookbook/CREDITS.md](cookbook/CREDITS.md) (ECC © 2026 Affaan Mustafa, MIT;
   license in [cookbook/LICENSE-ECC](cookbook/LICENSE-ECC)).
 
+## Specialists and council
+
+A kitchen does better work when the session starts as a senior of the task's area, but only if
+that can be shown. [`specialists/`](specialists/README.md) has specialist prompts, the script that
+measures each one against the plain model, and a council that argues about an idea before you pay
+for it. Prompts are in Portuguese; the scripts and their output labels are in English.
+
+```bash
+S=$PWD/specialists/frontend    # from the root of this repo
+(cd ~/my-project && claude --append-system-prompt "$(cat "$S/essencia.md") Pasta do manual: $S" --add-dir "$S")
+python3 specialists/prove.py all --reps 6      # does it beat the plain model? by how much?
+python3 specialists/council.py "replace our spreadsheet with an app"
+```
+
+A specialist that does not beat the plain model by a point is not published here.
+
 ## Optional: the toolkit
 
 The kitchen needs only the requirements above. This is what it is run with in practice,
@@ -271,6 +287,7 @@ macos/             native menu-bar app (SwiftUI, Liquid Glass) with Claude usage
 shell/             opt-in zsh guard for non-human shells
 examples/          adapter, QA adapter, task doc (before and after /save), demo project
 cookbook/          recipe catalog (COOKBOOK.md, graph, indexes), CREDITS, fetch_pantry.sh
+specialists/       specialist prompts (pt-BR), prove.py (specialist x plain model), council.py (six-hats council)
 docs/              architecture, adapter, manifest, gates, QA, integrations, toolkit, menubar, troubleshooting
 tests/             pytest suite (runs every script's --selftest too)
 install.sh         symlink installer (--dry-run, --uninstall, --yes, --with-security)
