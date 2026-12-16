@@ -261,20 +261,20 @@ mas ninguém testou ainda.
 ## Livro de receitas (cookbook)
 
 Antes de construir algo novo, veja se já existe uma receita pronta. `cookbook/` é um catálogo
-pesquisável de 565 agents, commands, skills, regras, scripts e hooks, indexado por ocasião
+pesquisável de 540 agents, commands, skills, regras, scripts e hooks, indexado por ocasião
 ("quando precisamos de um agendador, SEO, um revisor de outra linguagem..."), montado a partir
-do [Everything Claude Code](https://github.com/affaan-m/ECC) (ECC, MIT) e de ideias da análise
-do work-cli. Receita nunca roda como está: cada uma vira uma tarefa que a adapta e prova o resultado.
+do [Everything Claude Code](https://github.com/affaan-m/ECC) (ECC, MIT).
+Receita nunca roda como está: cada uma vira uma tarefa que a adapta e prova o resultado.
 
 - **Buscar:** a skill `cookbook` (instalada junto com as outras) roda
   `graphify query "<tema>" --graph cookbook/graphify-out/graph.json`; funciona também em
   português ("agendador"). Ou leia [`cookbook/COOKBOOK.md`](cookbook/COOKBOOK.md), agrupado por ocasião.
-- **Despensa:** o catálogo aponta para os repositórios de origem, que não vêm junto. Rode
-  `bash cookbook/fetch_pantry.sh` para baixá-los em `cookbook/pantry/` (fora do git; a cópia do ECC
+- **Despensa:** o catálogo aponta para o repositório de origem, que não vem junto. Rode
+  `bash cookbook/fetch_pantry.sh` para baixá-lo em `cookbook/pantry/` (fora do git; a cópia do ECC
   fica presa a um commit e todo `CLAUDE.md` vira `CLAUDE.ref.md`, para nunca ser carregado como
-  instrução). O work-cli é privado: o script pula sem acesso.
+  instrução).
 - **Contexto:** [docs/ecc-adoption-plan.md](docs/ecc-adoption-plan.md) (a brigada da cozinha e o
-  plano), [docs/work-cli-adoption-plan.md](docs/work-cli-adoption-plan.md) e
+  plano) e
   [docs/ecc/](docs/ecc/) (o que revisamos no ECC e por quê). Os docs estão em inglês.
 - **Créditos:** [cookbook/CREDITS.md](cookbook/CREDITS.md) (ECC © 2026 Affaan Mustafa, MIT;
   licença em [cookbook/LICENSE-ECC](cookbook/LICENSE-ECC)).

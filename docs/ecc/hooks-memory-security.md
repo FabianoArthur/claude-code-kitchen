@@ -18,7 +18,7 @@ Installing the package would add ~170 files to `~/.claude` and edit `settings.js
 | `pre:bash:dispatcher` (quality, tmux, push, GateGuard) | PreToolUse Bash; groups commit checks (lint, message, secrets) | `rtk` (output), nothing for commits | **adapt** only the "secret in commit/write" part |
 | `pre:powershell:gateguard-fact-force` / `pre:edit-write:gateguard-fact-force` | Denies the first edit of each file until the agent cites facts (who imports it, schema); a destructive command requires a target list + rollback | Nothing; only acceptance criteria in the task | **adapt** (minimal version: destructive = `rm -rf`, `Remove-Item -Recurse`, `git reset --hard`, ERP `DELETE`) |
 | `pre:config-protection` | Blocks edits to lint/format config (the agent "fixes" the check instead of the code) | — | **adapt**: our list = the watcher's `config.json`, `.mcp.json`, `settings*.json`, `tokens*.env`, the project's `CLAUDE.md` |
-| `block-no-verify` | Blocks `git --no-verify`, `-c core.hooksPath=` | — (cooks do not push; the CRM is a colleague's repo) | **adapt** (3 lines, in the PreToolUse guard) |
+| `block-no-verify` | Blocks `git --no-verify`, `-c core.hooksPath=` | — (cooks do not push; the web app is a colleague's repo) | **adapt** (3 lines, in the PreToolUse guard) |
 | `pre:mcp-health-check` + `post:mcp-health-check` | Blocks MCP calls to an unhealthy server, tries to reconnect | No critical MCP in the kitchen | **ignore** |
 | `pre:governance-capture` | Records detected secrets, violations and approval requests in SQLite (`ECC_GOVERNANCE_CAPTURE=1`) | `vigia.log` (tmux only) | **adapt** as a plain `.jsonl` (see Top 5 #3) |
 | `pre:hookify-runtime` / `prompt:` / `stop:` | Local rules `.claude/hookify.*.local.md` (regex → warn/block), ignores git-tracked files for safety | `tarefa_enxuta.py` (fixed rule) | **ignore** for now (a single Python guard is enough) |
@@ -83,7 +83,7 @@ Installing the package would add ~170 files to `~/.claude` and edit `settings.js
 
 Already covered: tokens never read, a read-only ERP flag (`ERP_READ_ONLY=1`), writes only with `erp_write: yes`, approval only in the terminal. Missing (the "minimum bar" checklist):
 
-1. **PreToolUse guard** (a policy between the model and the action), already proposed in [work-cli-adoption-plan.md](../work-cli-adoption-plan.md); here we only add the content: block reads of secret paths (`.env`, the ERP credentials file, `.clickup_token`), `--no-verify`, destructive commands without a target, edits to protected config.
+1. **PreToolUse guard** (a policy between the model and the action), already proposed in the tooling plan; here we only add the content: block reads of secret paths (`.env`, the ERP credentials file, `.clickup_token`), `--no-verify`, destructive commands without a target, edits to protected config.
 2. **Structured log of tool calls** (tool, summary, files, decision): today there is only `vigia.log`. Useful for auditing a cook that "got lost".
 3. **Dead-man switch/heartbeat** and killing the **process group** (not just the parent): the watcher sees the tmux session; it still needs to kill orphaned children (`taskkill /T` on Windows) and react to a hang with no output for N minutes.
 4. **Sanitization** of received text (invisible Unicode/bidi characters, hidden HTML comments) before the cook reads attachments/Discord/ClickUp. **Adapt** as a simple Python filter.

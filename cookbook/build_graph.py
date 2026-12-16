@@ -6,7 +6,7 @@ Rebuild everything (from the repo root; needs the pantry for the hook names):
 
 Inputs (read-only): cookbook/COOKBOOK.md, cookbook/ecc-index.md, docs/ecc-adoption-plan.md (only used to
 link recipes to roles; its text is never copied into the graph), <pantry>/ecc/hooks/hooks.json (only to
-name the 27 hooks). work-cli is cited as a source.
+name the 27 hooks).
 Output: cookbook/graphify-out/ (graph.json, GRAPH_REPORT.md, graph.html).
 All paths inside the graph are relative (to agentes/ locally, to the repo root once published) and use "/".
 
@@ -26,14 +26,13 @@ REC = AG / "cookbook"
 OUT = REC / "graphify-out"
 
 # Two layouts, same script:
-#  - published repo: docs/ at the root, pantry in cookbook/pantry/{ecc,work-cli}
-#  - local workspace: docs in pub/en/docs, pantry in ref/{ecc,work-cli}
+#  - published repo: docs/ at the root, pantry in cookbook/pantry/ecc
+#  - local workspace: docs in pub/en/docs, pantry in ref/ecc
 if (AG / "docs" / "ecc-adoption-plan.md").exists():
     DOCS, PAN, PAN_DIR = "docs", "pantry", REC / "pantry"
 else:
     DOCS, PAN, PAN_DIR = "pub/en/docs", "ref", AG / "ref"
 DOC_ECC = f"{DOCS}/ecc-adoption-plan.md"  # source of the brigade roles (read-only)
-DOC_WCLI = f"{DOCS}/work-cli-adoption-plan.md"
 
 ECC_COMMIT = "d2ef268"
 ECC_VER = "2.2.3"
@@ -62,7 +61,6 @@ SINONIMOS = {
     "quality, testing": "qualidade testes TDD revisão processo engenharia superpowers provador verificação",
     "windows and desktop": "Windows desktop aplicativo PowerShell WinUI instalador",
     "ecc itself": "o próprio ECC instalação scripts manifests guias hooks Node",
-    "work-cli": "work-cli ClickUp frota SSH Postgres grafo de código módulos Go agendador",
 }
 
 # kitchen brigade: key = accent-free pt-BR name (the English row of docs/ecc-adoption-plan.md is matched by English name)  # noqa: E501
@@ -178,7 +176,6 @@ OCASIAO_PAPEL = {
     "quality, testing": ["Taster", "Station tasters", "Dishwasher"],
     "windows and desktop": ["Cook", "Station tasters"],
     "ecc itself": ["Chef", "Storekeeper"],
-    "work-cli": ["Maitre", "Chef", "Cashier"],
 }
 
 
@@ -233,14 +230,6 @@ def main():
         "source",
         PAN + "/ecc",
         f"Everything Claude Code v{ECC_VER}, commit {ECC_COMMIT}. Read-only pantry in " + PAN + "/ecc.",
-        ft="concept",
-    )
-    no(
-        "source-workcli",
-        "source: work-cli v0.6.1",
-        "source",
-        PAN + "/work-cli",
-        "work-cli v0.6.1 (Go). Read-only pantry in " + PAN + "/work-cli.",
         ft="concept",
     )
 
@@ -318,11 +307,10 @@ def main():
                 if re.search(r"(?<![\w-])" + re.escape(norm(nome)) + r"(?![\w-])", t):
                     aresta(rid, pid, "serves_role", DOC_ECC, "INFERRED")
 
-    # ---- occasions and work-cli (from COOKBOOK.md)
+    # ---- occasions (from COOKBOOK.md)
     sec2 = livro.split("## 2. Menu by occasion", 1)[1].split("\n## 3.", 1)[0]
     blocos = re.split(r"^### When we need… ", sec2, flags=re.M)[1:]
     ocasioes = []
-    workcli = {}
     sem_receita = []
     extras = []
     for b in blocos:
@@ -346,7 +334,7 @@ def main():
             synonyms=SINONIMOS[chave],
         )
         ocasioes.append(oid)
-        aresta(oid, "source-workcli" if chave == "work-cli" else "source-ecc", "uses_source", "cookbook/COOKBOOK.md")
+        aresta(oid, "source-ecc", "uses_source", "cookbook/COOKBOOK.md")
         for pnome in OCASIAO_PAPEL[chave]:
             pid = papeis[pnome][0] if pnome in papeis else None
             assert pid, f"missing role: {pnome}"
@@ -356,15 +344,6 @@ def main():
             if len(c) < 3 or c[0] == "recipe":
                 continue
             nome, tipo, cam = c[0], c[1], c[2].strip("`")
-            if cam.startswith(PAN + "/work-cli"):
-                wid = "wcli-" + slug(cam + "-" + nome)[:70]
-                if wid not in nodes:
-                    no(wid, f"work-cli: {nome}", "work-cli module", cam, f"{tipo}. {nome}")
-                    aresta(wid, "source-workcli", "comes_from", "cookbook/COOKBOOK.md")
-                workcli[wid] = cam
-                aresta(wid, oid, "serves_occasion", "cookbook/COOKBOOK.md")
-                nrec += 1
-                continue
             alvo = por_caminho.get(cam)
             if not alvo:  # rules folder
                 alvo = [i for k, v in por_caminho.items() if k.startswith(cam + "/") for i in v]
@@ -384,25 +363,24 @@ def main():
     sec3 = livro.split("## 3. Already on the menu", 1)[1]
     no(
         "menu-of-the-day",
-        "already on the menu (what the INFRA-033 plan brings)",
+        "already on the menu (what the adoption plan brings)",
         "menu",
         DOC_ECC,
-        "Items of the INFRA-033 plan: already adapted or being adapted; not new recipes. Synonyms: cardápio do dia, já no plano.",  # noqa: E501
+        "Items of the adoption plan: already adapted or being adapted; not new recipes. Synonyms: cardápio do dia, já no plano.",  # noqa: E501
         ft="concept",
         synonyms="cardápio do dia já no plano",
     )
     aresta("menu-of-the-day", "source-ecc", "uses_source", DOC_ECC)
-    aresta("menu-of-the-day", "source-workcli", "uses_source", DOC_WCLI)
     tipos = {"Agents": "agent", "Commands": "command", "Skills": "skill"}
     ncard = 0
     for m in re.finditer(r"^- \*\*([^:*]+):\*\* (.*)$", sec3, re.M):
         cat, itens = m.group(1).strip(), m.group(2)
-        if cat not in tipos and cat not in ("Rules", "work-cli", "Contexts/workflows"):
+        if cat not in tipos and cat not in ("Rules", "Contexts/workflows"):
             continue
         for it in re.split(r",\s*(?![^()]*\))", itens):
             nome = (
                 re.sub(r"\(.*?\)", "", it).strip().strip("'").split(" ")[0]
-                if cat in tipos or cat == "work-cli"
+                if cat in tipos
                 else it.strip()
             )
             if not nome:
@@ -413,7 +391,7 @@ def main():
                 f"menu {cat}: {nome}",
                 "menu item",
                 DOC_ECC,
-                f"INFRA-033 plan item ({cat}). {it.strip()}",
+                f"Adoption plan item ({cat}). {it.strip()}",
                 ft="concept",
             )
             aresta(cid, "menu-of-the-day", "part_of", "cookbook/COOKBOOK.md")
@@ -428,9 +406,7 @@ def main():
                     alvo += [
                         i for k, v in por_caminho.items() if k.startswith(pre + "/") or k == pre + ".md" for i in v
                     ]
-            if cat == "work-cli":
-                aresta(cid, "source-workcli", "comes_from", DOC_WCLI)
-            elif alvo:
+            if alvo:
                 for rid in alvo:
                     aresta(cid, rid, "is_recipe", "cookbook/COOKBOOK.md")
             else:
@@ -513,7 +489,11 @@ def main():
     (OUT / "GRAPH_REPORT.md").write_text(rel, encoding="utf-8")
     to_json(G, comunidades, str(OUT / "graph.json"), force=True, community_labels=rotulos)
     try:
-        to_html(G, comunidades, str(OUT / "graph.html"), community_labels=rotulos)
+        html = OUT / "graph.html"
+        to_html(G, comunidades, str(html), community_labels=rotulos)
+        # graphify writes the absolute output path in the title: never publish it
+        limpo = re.sub(r"<title>[^<]*</title>", "<title>cookbook graph</title>", html.read_text(encoding="utf-8"))
+        html.write_text(limpo, encoding="utf-8", newline="\n")
     except Exception as ex:  # graph too large for html: the rest is enough
         print("WARNING: graph.html not generated:", ex, file=sys.stderr)
         (OUT / "graph.html").unlink(missing_ok=True)
@@ -524,8 +504,6 @@ def main():
     print(
         "ECC recipes:",
         contagem,
-        "| work-cli:",
-        len(workcli),
         "| occasions:",
         len(ocasioes),
         "| roles:",

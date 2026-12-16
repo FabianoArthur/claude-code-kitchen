@@ -1,17 +1,18 @@
-# Graph Report - agentes  (2026-11-16)
+# Graph Report - agentes  (2026-12-16)
 
 ## Corpus Check
 - built by script (cookbook/build_graph.py), no LLM; no files scanned
 
 ## Summary
-- 818 nodes · 2406 edges · 38 communities (21 shown, 17 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 86 edges (avg confidence: 0.5)
+- 780 nodes · 2293 edges · 41 communities (21 shown, 20 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 83 edges (avg confidence: 0.5)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Another language (Go, Rust, JavaKotlin, C++, CF (125)|Another language (Go, Rust, Java/Kotlin, C++, C#/F (125)]]
 - [[_COMMUNITY_ECC itself (installation, scripts, manifests, guid (104)|ECC itself (installation, scripts, manifests, guid (104)]]
 - [[_COMMUNITY_Machine fleet, scheduler and multi-agent orchestra (66)|Machine fleet, scheduler and multi-agent orchestra (66)]]
+- [[_COMMUNITY_Another language (Go, Rust, JavaKotlin, C++, CF (63)|Another language (Go, Rust, Java/Kotlin, C++, C#/F (63)]]
+- [[_COMMUNITY_rule (62)|rule (62)]]
 - [[_COMMUNITY_Quality, testing and engineering process (what sup (61)|Quality, testing and engineering process (what sup (61)]]
 - [[_COMMUNITY_ReactTypeScript web app (front-end, design, acces (52)|React/TypeScript web app (front-end, design, acces (52)]]
 - [[_COMMUNITY_Memory, continuous learning and docsskills govern (37)|Memory, continuous learning and docs/skills govern (37)]]
@@ -21,15 +22,17 @@
 - [[_COMMUNITY_Applied AI, ML, RAG, recommendation, search and pr (33)|Applied AI, ML, RAG, recommendation, search and pr (33)]]
 - [[_COMMUNITY_Crypto, DeFi, trading and prediction markets (30)|Crypto, DeFi, trading and prediction markets (30)]]
 - [[_COMMUNITY_Networking, homelab and office infrastructure (30)|Networking, homelab and office infrastructure (30)]]
-- [[_COMMUNITY_menu item (30)|menu item (30)]]
-- [[_COMMUNITY_work-cli (modules left out) (27)|work-cli (modules left out) (27)]]
 - [[_COMMUNITY_Marketing, SEO, content, social media, sales and i (25)|Marketing, SEO, content, social media, sales and i (25)]]
 - [[_COMMUNITY_Business operations (billing, logistics, e-mail, J (25)|Business operations (billing, logistics, e-mail, J (25)]]
+- [[_COMMUNITY_menu item (13)|menu item (13)]]
 - [[_COMMUNITY_rule (13)|rule (13)]]
 - [[_COMMUNITY_rule (7)|rule (7)]]
 - [[_COMMUNITY_rule (6)|rule (6)]]
 - [[_COMMUNITY_agent (5)|agent (5)]]
 - [[_COMMUNITY_agent (5)|agent (5)]]
+- [[_COMMUNITY_agent (2)|agent (2)]]
+- [[_COMMUNITY_agent (2)|agent (2)]]
+- [[_COMMUNITY_agent (2)|agent (2)]]
 - [[_COMMUNITY_agent (2)|agent (2)]]
 - [[_COMMUNITY_agent (2)|agent (2)]]
 - [[_COMMUNITY_agent (2)|agent (2)]]
@@ -54,11 +57,11 @@
 3. `occasion: Machine fleet, scheduler and multi-agent orchestration [frota de máquinas agendador scheduler cron SSH orquestração multiagente fila workers paralelo]` - 134 edges
 4. `occasion: Quality, testing and engineering process (what superpowers already covers) [qualidade testes TDD revisão processo engenharia superpowers provador verificação]` - 126 edges
 5. `occasion: React/TypeScript web app (front-end, design, accessibility, E2E) [frontend front-end React Vue Next Angular acessibilidade a11y E2E Playwright design site interface aplicativo web]` - 106 edges
-6. `already on the menu (what the INFRA-033 plan brings)` - 102 edges
+6. `already on the menu (what the adoption plan brings)` - 79 edges
 7. `occasion: Mobile (Flutter, Android, iOS, Compose, React Native, SwiftUI) [celular aplicativo móvel Flutter Android iOS Compose React Native SwiftUI app]` - 73 edges
 8. `occasion: Python/Node back-end, APIs, containers and deployment [backend API REST FastAPI Django Node Docker contêiner container deploy servidor Python]` - 69 edges
 9. `occasion: Memory, continuous learning and docs/skills governance [memória aprendizado contínuo governança docs skills instinto]` - 63 edges
-10. `occasion: work-cli (modules left out) [work-cli ClickUp frota SSH Postgres grafo de código módulos Go agendador]` - 54 edges
+10. `occasion: Marketing, SEO, content, social media, sales and investors [marketing SEO conteúdo redes sociais vendas investidores blog campanha copy texto publicidade]` - 51 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `script: agent-convert.js` --serves_occasion--> `occasion: ECC itself (installation, scripts, manifests, guides, Node hooks) [o próprio ECC instalação scripts manifests guias hooks Node]`  [EXTRACTED]
@@ -71,9 +74,6 @@
   pantry/ecc/scripts/build-opencode.js → cookbook/COOKBOOK.md
 - `script: build-pi-core.js` --serves_occasion--> `occasion: ECC itself (installation, scripts, manifests, guides, Node hooks) [o próprio ECC instalação scripts manifests guias hooks Node]`  [EXTRACTED]
   pantry/ecc/scripts/build-pi-core.js → cookbook/COOKBOOK.md
-
-## Import Cycles
-- None detected.
 
 ## Hyperedges (group relationships)
 - **occasion: React/TypeScript web app (front-end, design, accessibility, E2E) (recipes)** — occasion-react-typescript-web-app-front-end-design-accessibility-e2e, ecc-agent-pantry-ecc-agents-a11y-architect-md, ecc-agent-pantry-ecc-agents-e2e-runner-md, ecc-agent-pantry-ecc-agents-react-build-resolver-md, ecc-agent-pantry-ecc-agents-vue-reviewer-md, ecc-command-pantry-ecc-commands-react-build-md, ecc-rule-pantry-ecc-rules-angular-coding-style-md, ecc-rule-pantry-ecc-rules-angular-hooks-md, ecc-rule-pantry-ecc-rules-angular-patterns-md, ecc-rule-pantry-ecc-rules-angular-security-md, ecc-rule-pantry-ecc-rules-angular-testing-md, ecc-rule-pantry-ecc-rules-nuxt-coding-style-md, ecc-rule-pantry-ecc-rules-nuxt-hooks-md, ecc-rule-pantry-ecc-rules-nuxt-patterns-md, ecc-rule-pantry-ecc-rules-nuxt-security-md, ecc-rule-pantry-ecc-rules-nuxt-testing-md, ecc-rule-pantry-ecc-rules-vue-coding-style-md, ecc-rule-pantry-ecc-rules-vue-hooks-md, ecc-rule-pantry-ecc-rules-vue-patterns-md, ecc-rule-pantry-ecc-rules-vue-security-md, ecc-rule-pantry-ecc-rules-vue-testing-md, ecc-skill-pantry-ecc-skills-accessibility-skill-md, ecc-skill-pantry-ecc-skills-angular-developer-skill-md, ecc-skill-pantry-ecc-skills-browser-qa-skill-md, ecc-skill-pantry-ecc-skills-bun-runtime-skill-md, ecc-skill-pantry-ecc-skills-click-path-audit-skill-md, ecc-skill-pantry-ecc-skills-dashboard-builder-skill-md, ecc-skill-pantry-ecc-skills-design-system-skill-md, ecc-skill-pantry-ecc-skills-e2e-testing-skill-md, ecc-skill-pantry-ecc-skills-frontend-a11y-skill-md, ecc-skill-pantry-ecc-skills-frontend-design-direction-skill-md, ecc-skill-pantry-ecc-skills-frontend-patterns-skill-md, ecc-skill-pantry-ecc-skills-frontend-slides-skill-md, ecc-skill-pantry-ecc-skills-i18n-sync-skill-md, ecc-skill-pantry-ecc-skills-liquid-glass-design-skill-md, ecc-skill-pantry-ecc-skills-make-interfaces-feel-better-skill-md, ecc-skill-pantry-ecc-skills-motion-advanced-skill-md, ecc-skill-pantry-ecc-skills-motion-foundations-skill-md, ecc-skill-pantry-ecc-skills-motion-patterns-skill-md, ecc-skill-pantry-ecc-skills-nextjs-turbopack-skill-md, ecc-skill-pantry-ecc-skills-nuxt4-patterns-skill-md, ecc-skill-pantry-ecc-skills-react-patterns-skill-md, ecc-skill-pantry-ecc-skills-react-performance-skill-md, ecc-skill-pantry-ecc-skills-react-testing-skill-md, ecc-skill-pantry-ecc-skills-taste-skill-md, ecc-skill-pantry-ecc-skills-taste-application-skill-md, ecc-skill-pantry-ecc-skills-taste-distillation-skill-md, ecc-skill-pantry-ecc-skills-typescript-patterns-skill-md, ecc-skill-pantry-ecc-skills-ui-demo-skill-md, ecc-skill-pantry-ecc-skills-ui-to-vue-skill-md, ecc-skill-pantry-ecc-skills-vite-patterns-skill-md, ecc-skill-pantry-ecc-skills-vue-patterns-skill-md [EXTRACTED 1.00]
@@ -96,74 +96,73 @@
 - **occasion: Memory, continuous learning and docs/skills governance (recipes)** — occasion-memory-continuous-learning-and-docs-skills-governance, ecc-command-pantry-ecc-commands-evolve-md, ecc-command-pantry-ecc-commands-hookify-md, ecc-command-pantry-ecc-commands-hookify-configure-md, ecc-command-pantry-ecc-commands-hookify-help-md, ecc-command-pantry-ecc-commands-hookify-list-md, ecc-command-pantry-ecc-commands-instinct-export-md, ecc-command-pantry-ecc-commands-instinct-import-md, ecc-command-pantry-ecc-commands-instinct-status-md, ecc-command-pantry-ecc-commands-learn-md, ecc-command-pantry-ecc-commands-promote-md, ecc-command-pantry-ecc-commands-prune-md, ecc-command-pantry-ecc-commands-skill-create-md, ecc-command-pantry-ecc-commands-skill-health-md, ecc-skill-pantry-ecc-skills-ck-skill-md, ecc-skill-pantry-ecc-skills-context-and-decisions-skill-md, ecc-skill-pantry-ecc-skills-continuous-learning-skill-md, ecc-skill-pantry-ecc-skills-continuous-learning-v2-skill-md, ecc-skill-pantry-ecc-skills-delivery-gate-skill-md, ecc-skill-pantry-ecc-skills-docs-governance-skill-md, ecc-skill-pantry-ecc-skills-documentation-lookup-skill-md, ecc-skill-pantry-ecc-skills-gateguard-skill-md, ecc-skill-pantry-ecc-skills-hookify-rules-skill-md, ecc-skill-pantry-ecc-skills-living-docs-governance-skill-md, ecc-skill-pantry-ecc-skills-module-governance-skill-md, ecc-skill-pantry-ecc-skills-rules-distill-skill-md, ecc-skill-pantry-ecc-skills-skill-comply-skill-md, ecc-skill-pantry-ecc-skills-skill-host-compat-skill-md, ecc-skill-pantry-ecc-skills-skill-scout-skill-md, ecc-skill-pantry-ecc-skills-skill-stocktake-skill-md, ecc-skill-pantry-ecc-skills-unified-memory-skill-md [EXTRACTED 1.00]
 - **occasion: Cost, tokens and performance measurement (recipes)** — occasion-cost-tokens-and-performance-measurement, ecc-agent-pantry-ecc-agents-harness-optimizer-md, ecc-agent-pantry-ecc-agents-performance-optimizer-md, ecc-command-pantry-ecc-commands-cost-report-md, ecc-command-pantry-ecc-commands-token-card-md, ecc-skill-pantry-ecc-skills-benchmark-skill-md, ecc-skill-pantry-ecc-skills-benchmark-methodology-skill-md, ecc-skill-pantry-ecc-skills-benchmark-optimization-loop-skill-md, ecc-skill-pantry-ecc-skills-context-budget-skill-md, ecc-skill-pantry-ecc-skills-cost-tracking-skill-md, ecc-skill-pantry-ecc-skills-ecc-tools-cost-audit-skill-md, ecc-skill-pantry-ecc-skills-eval-harness-skill-md, ecc-skill-pantry-ecc-skills-strategic-compact-skill-md, ecc-skill-pantry-ecc-skills-token-budget-advisor-skill-md, ecc-skill-pantry-ecc-skills-token-card-skill-md [EXTRACTED 1.00]
 - **occasion: Quality, testing and engineering process (what superpowers already covers) (recipes)** — occasion-quality-testing-and-engineering-process-what-superpowers-alr, ecc-agent-pantry-ecc-agents-build-error-resolver-md, ecc-agent-pantry-ecc-agents-code-architect-md, ecc-agent-pantry-ecc-agents-code-explorer-md, ecc-agent-pantry-ecc-agents-code-reviewer-md, ecc-agent-pantry-ecc-agents-comment-analyzer-md, ecc-agent-pantry-ecc-agents-doc-updater-md, ecc-agent-pantry-ecc-agents-docs-lookup-md, ecc-agent-pantry-ecc-agents-planner-md, ecc-agent-pantry-ecc-agents-pr-test-analyzer-md, ecc-agent-pantry-ecc-agents-tdd-guide-md, ecc-agent-pantry-ecc-agents-type-design-analyzer-md, ecc-command-pantry-ecc-commands-aside-md, ecc-command-pantry-ecc-commands-build-fix-md, ecc-command-pantry-ecc-commands-checkpoint-md, ecc-command-pantry-ecc-commands-code-review-md, ecc-command-pantry-ecc-commands-feature-dev-md, ecc-command-pantry-ecc-commands-harness-audit-md, ecc-command-pantry-ecc-commands-issue-review-md, ecc-command-pantry-ecc-commands-plan-md, ecc-command-pantry-ecc-commands-plan-canvas-md, ecc-command-pantry-ecc-commands-plan-prd-md, ecc-command-pantry-ecc-commands-prp-commit-md, ecc-command-pantry-ecc-commands-prp-implement-md, ecc-command-pantry-ecc-commands-prp-plan-md, ecc-command-pantry-ecc-commands-prp-pr-md, ecc-command-pantry-ecc-commands-prp-prd-md, ecc-command-pantry-ecc-commands-quality-gate-md, ecc-command-pantry-ecc-commands-resume-session-md, ecc-command-pantry-ecc-commands-review-pr-md, ecc-command-pantry-ecc-commands-save-session-md, ecc-command-pantry-ecc-commands-sessions-md, ecc-command-pantry-ecc-commands-test-coverage-md, ecc-command-pantry-ecc-commands-update-codemaps-md, ecc-command-pantry-ecc-commands-update-docs-md, ecc-extra-pantry-ecc-contexts-contexts-dev-research-review-short-modes, ecc-rule-pantry-ecc-rules-common-agents-md, ecc-rule-pantry-ecc-rules-common-code-review-md, ecc-rule-pantry-ecc-rules-common-coding-style-md, ecc-rule-pantry-ecc-rules-common-development-workflow-md, ecc-rule-pantry-ecc-rules-common-git-workflow-md, ecc-rule-pantry-ecc-rules-common-hooks-md, ecc-rule-pantry-ecc-rules-common-patterns-md, ecc-rule-pantry-ecc-rules-common-performance-md, ecc-rule-pantry-ecc-rules-common-security-md, ecc-rule-pantry-ecc-rules-common-testing-md, ecc-skill-pantry-ecc-skills-brownfield-retrospective-skill-md, ecc-skill-pantry-ecc-skills-change-impact-skill-md, ecc-skill-pantry-ecc-skills-code-tour-skill-md, ecc-skill-pantry-ecc-skills-codebase-onboarding-skill-md, ecc-skill-pantry-ecc-skills-codehealth-mcp-skill-md, ecc-skill-pantry-ecc-skills-coding-standards-skill-md, ecc-skill-pantry-ecc-skills-inherit-legacy-style-skill-md, ecc-skill-pantry-ecc-skills-module-regression-skill-md, ecc-skill-pantry-ecc-skills-plankton-code-quality-skill-md, ecc-skill-pantry-ecc-skills-product-capability-skill-md, ecc-skill-pantry-ecc-skills-product-lens-skill-md, ecc-skill-pantry-ecc-skills-tdd-workflow-skill-md, ecc-skill-pantry-ecc-skills-terminal-ops-skill-md, ecc-skill-pantry-ecc-skills-verification-loop-skill-md, ecc-skill-pantry-ecc-skills-workspace-surface-audit-skill-md [EXTRACTED 1.00]
-- **occasion: ECC itself (installation, scripts, manifests, guides, Node hooks) (recipes)** — occasion-ecc-itself-installation-scripts-manifests-guides-node-hooks, ecc-command-pantry-ecc-commands-auto-update-md, ecc-command-pantry-ecc-commands-ecc-guide-md, ecc-command-pantry-ecc-commands-project-init-md, ecc-command-pantry-ecc-commands-setup-pm-md, ecc-extra-pantry-ecc-ecc2-ecc2-rust-tui-alpha-session-sqlite, ecc-extra-pantry-ecc-claude-ref-md-claude-ref-md-ecc-s-claude-md-renamed, ecc-extra-pantry-ecc-soul-md-soul-md-the-ecc-manifesto, ecc-hook-01-pre-bash-dispatcher, ecc-hook-02-gateguard-fact-force, ecc-hook-03-doc-file-warning, ecc-hook-04-suggest-compact, ecc-hook-05-observe-runner, ecc-hook-06-governance-capture, ecc-hook-07-config-protection, ecc-hook-08-mcp-health-check, ecc-hook-09-gateguard-fact-force, ecc-hook-10-hookify-runtime, ecc-hook-11-hookify-runtime, ecc-hook-12-pre-compact, ecc-hook-13-session-start-bootstrap, ecc-hook-14-plan-canvas-sessions, ecc-hook-15-posttooluse-dispatcher, ecc-hook-16-posttooluse-dispatcher, ecc-hook-17-mcp-health-check, ecc-hook-18-skill-run-tracker, ecc-hook-19-hookify-runtime, ecc-hook-20-plan-canvas-pending, ecc-hook-21-stop-format-typecheck, ecc-hook-22-check-console-log, ecc-hook-23-session-end, ecc-hook-24-evaluate-session, ecc-hook-25-cost-tracker, ecc-hook-26-desktop-notify, ecc-hook-27-session-end-marker, ecc-extra-pantry-ecc-install-ps1-install-ps1-do-not-run-writes-to-claude-, ecc-extra-pantry-ecc-manifests-manifests-install-modules-and-profiles, ecc-extra-pantry-ecc-mcp-configs-mcp-configs-dozens-of-mcps-almost-all-sa, ecc-rule-pantry-ecc-rules-readme-md, ecc-extra-pantry-ecc-schemas-schemas-memory-schema-json-inspires-memo, ecc-script-pantry-ecc-scripts-astra-review-js, ecc-script-pantry-ecc-scripts-catalog-js, ecc-script-pantry-ecc-scripts-discussion-audit-js, ecc-script-pantry-ecc-scripts-ecc-js, ecc-script-pantry-ecc-scripts-eval-harness-js, ecc-script-pantry-ecc-scripts-harness-adapter-compliance-js, ecc-script-pantry-ecc-scripts-harness-audit-js, ecc-script-pantry-ecc-scripts-plan-canvas-js, ecc-script-pantry-ecc-scripts-platform-audit-js, ecc-script-pantry-ecc-scripts-preview-pack-smoke-js, ecc-script-pantry-ecc-scripts-release-approval-gate-js, ecc-script-pantry-ecc-scripts-release-video-suite-js, ecc-script-pantry-ecc-scripts-release-sh, ecc-script-pantry-ecc-scripts-skills-health-js, ecc-script-pantry-ecc-scripts-agent-convert-js, ecc-script-pantry-ecc-scripts-build-opencode-js, ecc-script-pantry-ecc-scripts-build-pi-core-js, ecc-script-pantry-ecc-scripts-gemini-adapt-agents-js, ecc-script-pantry-ecc-scripts-orchestrate-codex-worker-sh, ecc-script-pantry-ecc-scripts-qwen-adapt-agents-js, ecc-script-pantry-ecc-scripts-sync-ecc-to-codex-sh [EXTRACTED 1.00]
-- **occasion: work-cli (modules left out) (recipes)** — occasion-work-cli-modules-left-out, wcli-pantry-work-cli-internal-cli-app-go-app-go-command-registry-and-exit-c, wcli-pantry-work-cli-internal-cli-bootstrap-go-bootstrap-go-provisions-an-s, wcli-pantry-work-cli-internal-cli-claude-sync-go-claude-sync-go-packages-cl, wcli-pantry-work-cli-internal-cli-clickup-go-clickup-go-clickup-commands, wcli-pantry-work-cli-internal-cli-daemon-go-daemon-go-per-worker-service-so, wcli-pantry-work-cli-internal-cli-database-go-database-go-per-task-postgres, wcli-pantry-work-cli-internal-cli-diagnostics-go-diagnostics-go-diagnostics, wcli-pantry-work-cli-internal-cli-fence-go-fence-go-lease-generation-for-pu, wcli-pantry-work-cli-internal-cli-fleet-go-fleet-go-rest-of-the-fleet-beyon, wcli-pantry-work-cli-internal-cli-graph-go-graph-go-graphify-graph-via-uvx, wcli-pantry-work-cli-internal-cli-host-go-host-go-fleet-host-management, wcli-pantry-work-cli-internal-cli-overview-go-overview-go-sprint-prs-sessio, wcli-pantry-work-cli-internal-cli-remote-go-remote-go-attach-resume-stop-ov, wcli-pantry-work-cli-internal-cli-run-go-run-go-task-run-worktree-graph-age, wcli-pantry-work-cli-internal-cli-scheduler-go-scheduler-go-worker-selectio, wcli-pantry-work-cli-internal-cli-session-go-session-go-attach-send-kill, wcli-pantry-work-cli-internal-cli-sprint-write-go-sprint-write-go-durable-c, wcli-pantry-work-cli-internal-cli-status-go-status-go-fleet-view-from-sqlit, wcli-pantry-work-cli-internal-cli-sync-go-sync-go-pulls-the-sprint-into-sql, wcli-pantry-work-cli-internal-cli-task-set-go-task-set-go-edits-frontmatter, wcli-pantry-work-cli-internal-cli-time-go-time-go-swappable-clock-for-tests, wcli-pantry-work-cli-internal-cli-update-go-update-go-rebuilds-and-publishe, wcli-pantry-work-cli-internal-cli-worktree-go-worktree-go-worktree-start-st, wcli-pantry-work-cli-internal-cli-heavy-go-self-tuning-limit-under-memory-p, wcli-pantry-work-cli-internal-internal-outside-cli-agent-coordinator-db-tas [EXTRACTED 1.00]
+- **occasion: ECC itself (installation, scripts, manifests, guides, Node hooks) (recipes)** — occasion-ecc-itself-installation-scripts-manifests-guides-node-hooks, ecc-command-pantry-ecc-commands-auto-update-md, ecc-command-pantry-ecc-commands-ecc-guide-md, ecc-command-pantry-ecc-commands-project-init-md, ecc-command-pantry-ecc-commands-setup-pm-md, ecc-extra-pantry-ecc-ecc2-ecc2-rust-tui-alpha-session-sqlite, ecc-extra-pantry-ecc-claude-ref-md-claude-ref-md-ecc-s-claude-md-renamed, ecc-extra-pantry-ecc-soul-md-soul-md-the-ecc-manifesto, ecc-hook-01-pre-bash-dispatcher, ecc-hook-02-gateguard-fact-force, ecc-hook-03-doc-file-warning, ecc-hook-04-suggest-compact, ecc-hook-05-observe-runner, ecc-hook-06-governance-capture, ecc-hook-07-config-protection, ecc-hook-08-mcp-health-check, ecc-hook-09-gateguard-fact-force, ecc-hook-10-hookify-runtime, ecc-hook-11-hookify-runtime, ecc-hook-12-pre-compact, ecc-hook-13-session-start-bootstrap, ecc-hook-14-plan-canvas-sessions, ecc-hook-15-posttooluse-dispatcher, ecc-hook-16-posttooluse-dispatcher, ecc-hook-17-mcp-health-check, ecc-hook-18-skill-run-tracker, ecc-hook-19-hookify-runtime, ecc-hook-20-plan-canvas-pending, ecc-hook-21-stop-format-typecheck, ecc-hook-22-check-console-log, ecc-hook-23-session-end, ecc-hook-24-evaluate-session, ecc-hook-25-cost-tracker, ecc-hook-26-desktop-notify, ecc-hook-27-session-end-marker, ecc-extra-pantry-ecc-install-ps1-install-ps1-do-not-run-writes-to-claude-, ecc-extra-pantry-ecc-manifests-manifests-install-modules-and-profiles, ecc-extra-pantry-ecc-mcp-configs-mcp-configs-dozens-of-mcps-almost-all-sa, ecc-rule-pantry-ecc-rules-readme-md, ecc-extra-pantry-ecc-schemas-schemas-memory-schema-json-inspires-memo, ecc-script-pantry-ecc-scripts-astra-review-js, ecc-script-pantry-ecc-scripts-catalog-js, ecc-script-pantry-ecc-scripts-discussion-audit-js, pantry_ecc_scripts_ecc_script_pantry_ecc_scripts_ecc_js, ecc-script-pantry-ecc-scripts-eval-harness-js, ecc-script-pantry-ecc-scripts-harness-adapter-compliance-js, ecc-script-pantry-ecc-scripts-harness-audit-js, ecc-script-pantry-ecc-scripts-plan-canvas-js, ecc-script-pantry-ecc-scripts-platform-audit-js, ecc-script-pantry-ecc-scripts-preview-pack-smoke-js, ecc-script-pantry-ecc-scripts-release-approval-gate-js, ecc-script-pantry-ecc-scripts-release-video-suite-js, ecc-script-pantry-ecc-scripts-release-sh, ecc-script-pantry-ecc-scripts-skills-health-js, ecc-script-pantry-ecc-scripts-agent-convert-js, ecc-script-pantry-ecc-scripts-build-opencode-js, ecc-script-pantry-ecc-scripts-build-pi-core-js, ecc-script-pantry-ecc-scripts-gemini-adapt-agents-js, ecc-script-pantry-ecc-scripts-orchestrate-codex-worker-sh, ecc-script-pantry-ecc-scripts-qwen-adapt-agents-js, ecc-script-pantry-ecc-scripts-sync-ecc-to-codex-sh [EXTRACTED 1.00]
 
-## Communities (38 total, 17 thin omitted)
+## Communities (41 total, 20 thin omitted)
 
-### Community 0 - "Another language (Go, Rust, Java/Kotlin, C++, C#/F (125)"
-Cohesion: 0.05
-Nodes (125): agent: bengali-reviewer, agent: cpp-build-resolver, agent: cpp-reviewer, agent: csharp-reviewer, agent: fsharp-reviewer, agent: go-build-resolver, agent: go-reviewer, agent: harmonyos-app-resolver (+117 more)
-
-### Community 1 - "ECC itself (installation, scripts, manifests, guid (104)"
+### Community 0 - "ECC itself (installation, scripts, manifests, guid (104)"
 Cohesion: 0.04
 Nodes (104): command: auto-update, command: ecc-guide, command: project-init, command: setup-pm, ECC guides: CLAUDE.ref.md (ECC's CLAUDE.md, renamed), ECC ecc2: ecc2/ (Rust TUI, alpha, session SQLite), ECC installer: install.ps1 (do NOT run: writes to ~/.claude and edits settings.json), ECC manifests: manifests/ (install modules and profiles) (+96 more)
 
-### Community 2 - "Machine fleet, scheduler and multi-agent orchestra (66)"
+### Community 1 - "Machine fleet, scheduler and multi-agent orchestra (66)"
 Cohesion: 0.06
 Nodes (66): agent: gan-generator, agent: gan-planner, command: epic-claim, command: epic-decompose, command: epic-publish, command: epic-review, command: epic-sync, command: epic-unblock (+58 more)
 
-### Community 3 - "Quality, testing and engineering process (what sup (61)"
+### Community 2 - "Another language (Go, Rust, Java/Kotlin, C++, C#/F (63)"
+Cohesion: 0.06
+Nodes (63): agent: bengali-reviewer, agent: cpp-build-resolver, agent: cpp-reviewer, agent: fsharp-reviewer, agent: go-reviewer, agent: java-build-resolver, agent: java-reviewer, agent: kotlin-build-resolver (+55 more)
+
+### Community 3 - "rule (62)"
+Cohesion: 0.03
+Nodes (62): agent: csharp-reviewer, agent: go-build-resolver, agent: harmonyos-app-resolver, agent: kotlin-reviewer, agent: php-reviewer, agent: swift-build-resolver, command: cpp-build, command: cpp-review (+54 more)
+
+### Community 4 - "Quality, testing and engineering process (what sup (61)"
 Cohesion: 0.07
 Nodes (61): agent: build-error-resolver, agent: code-architect, agent: code-explorer, agent: code-reviewer, agent: comment-analyzer, agent: doc-updater, agent: docs-lookup, agent: planner (+53 more)
 
-### Community 4 - "React/TypeScript web app (front-end, design, acces (52)"
+### Community 5 - "React/TypeScript web app (front-end, design, acces (52)"
 Cohesion: 0.08
 Nodes (52): agent: a11y-architect, agent: e2e-runner, agent: react-build-resolver, agent: vue-reviewer, command: react-build, rule: angular/coding-style.md, rule: angular/hooks.md, rule: angular/patterns.md (+44 more)
 
-### Community 5 - "Memory, continuous learning and docs/skills govern (37)"
+### Community 6 - "Memory, continuous learning and docs/skills govern (37)"
 Cohesion: 0.11
 Nodes (37): agent: conversation-analyzer, command: evolve, command: hookify-configure, command: hookify-help, command: hookify-list, command: hookify, command: instinct-export, command: instinct-import (+29 more)
 
-### Community 6 - "Mobile (Flutter, Android, iOS, Compose, React Nati (36)"
+### Community 7 - "Mobile (Flutter, Android, iOS, Compose, React Nati (36)"
 Cohesion: 0.11
 Nodes (36): agent: dart-build-resolver, agent: flutter-reviewer, command: flutter-build, command: flutter-review, command: flutter-test, rule: dart/coding-style.md, rule: dart/hooks.md, rule: dart/patterns.md (+28 more)
 
-### Community 7 - "Python/Node back-end, APIs, containers and deploym (34)"
+### Community 8 - "Python/Node back-end, APIs, containers and deploym (34)"
 Cohesion: 0.12
 Nodes (34): agent: django-build-resolver, agent: django-reviewer, agent: fastapi-reviewer, command: fastapi-review, skill: api-connector-builder, skill: api-design, skill: architecture-decision-records, skill: backend-patterns (+26 more)
 
-### Community 8 - "Databases and SQL (Postgres, MySQL, Redis, ClickHo (33)"
+### Community 9 - "Databases and SQL (Postgres, MySQL, Redis, ClickHo (33)"
 Cohesion: 0.11
 Nodes (33): agent: commit-reviewer, agent: database-reviewer, agent: opensource-forker, agent: opensource-packager, agent: opensource-sanitizer, agent: spec-miner, command: pr, skill: clickhouse-io (+25 more)
 
-### Community 9 - "Applied AI, ML, RAG, recommendation, search and pr (33)"
+### Community 10 - "Applied AI, ML, RAG, recommendation, search and pr (33)"
 Cohesion: 0.12
 Nodes (33): agent: harness-optimizer, agent: mle-reviewer, agent: performance-optimizer, agent: rag-pipeline-reviewer, command: cost-report, command: token-card, skill: benchmark-methodology, skill: benchmark-optimization-loop (+25 more)
 
-### Community 10 - "Crypto, DeFi, trading and prediction markets (30)"
+### Community 11 - "Crypto, DeFi, trading and prediction markets (30)"
 Cohesion: 0.13
 Nodes (30): agent: healthcare-reviewer, command: santa-loop, command: security-scan, ECC guides: docs/MCP-CONNECTOR-POLICY.md and the security roadmap, skill: agent-payment-x402, skill: agent-security-hardening, skill: defi-amm-security, skill: evm-token-decimals (+22 more)
 
-### Community 11 - "Networking, homelab and office infrastructure (30)"
+### Community 12 - "Networking, homelab and office infrastructure (30)"
 Cohesion: 0.12
 Nodes (30): agent: homelab-architect, agent: network-architect, agent: network-config-reviewer, agent: network-troubleshooter, command: astra-review, command: skill-host-compat, ECC guides: docs/ — guides for other harnesses (ANTIGRAVITY, CODEX-NAVIGATION, QWEN, DEEPSEEK-HARNESS, JOYCODE, HERMES-*), skill: cisco-ios-patterns (+22 more)
 
-### Community 12 - "menu item (30)"
-Cohesion: 0.13
-Nodes (30): agent: react-reviewer, agent: security-reviewer, agent: silent-failure-hunter, command: react-review, command: refactor-clean, skill: agent-self-evaluation, skill: parallel-execution-optimizer, skill: regex-vs-llm-structured-text (+22 more)
-
-### Community 13 - "work-cli (modules left out) (27)"
-Cohesion: 0.22
-Nodes (27): occasion: work-cli (modules left out) [work-cli ClickUp frota SSH Postgres grafo de código módulos Go agendador], source: work-cli v0.6.1, work-cli: app.go — command registry and exit codes (partly in the plan already), work-cli: bootstrap.go — provisions an SSH worker, work-cli: claude_sync.go — packages .claude for workers, work-cli: clickup.go — ClickUp commands, work-cli: daemon.go — per-worker service + socket, work-cli: database.go — per-task Postgres (+19 more)
-
-### Community 14 - "Marketing, SEO, content, social media, sales and i (25)"
+### Community 13 - "Marketing, SEO, content, social media, sales and i (25)"
 Cohesion: 0.16
 Nodes (25): agent: chief-of-staff, agent: marketing-agent, agent: seo-specialist, skill: article-writing, skill: brand-discovery, skill: brand-voice, skill: competitive-platform-analysis, skill: competitive-report-structure (+17 more)
 
-### Community 15 - "Business operations (billing, logistics, e-mail, J (25)"
+### Community 14 - "Business operations (billing, logistics, e-mail, J (25)"
 Cohesion: 0.16
 Nodes (25): command: jira, command: marketing-campaign, skill: automation-audit-ops, skill: carrier-relationship-management, skill: counterparty-channel-discipline, skill: customer-billing-ops, skill: customs-trade-compliance, skill: email-ops (+17 more)
+
+### Community 15 - "menu item (13)"
+Cohesion: 0.31
+Nodes (13): command: react-review, command: refactor-clean, skill: ai-regression-testing, skill: content-hash-cache-pattern, skill: parallel-execution-optimizer, menu Commands: react-review, menu Commands: refactor-clean, menu Contexts/workflows: 'group by severity' format (contexts); 'refute a serious finding' (workflow, idea) (+5 more)
 
 ### Community 16 - "rule (13)"
 Cohesion: 0.31
@@ -188,17 +187,17 @@ Nodes (5): agent: code-simplifier, agent: refactor-cleaner, menu Agents: code-si
 ## Knowledge Gaps
 - **2 isolated node(s):** `skill: orch-fix-defect`, `role: Waiter (Garçom) [garçom atendente despachante pedido discord]`
   These have ≤1 connection - possible missing edges or undocumented components.
-- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `already on the menu (what the INFRA-033 plan brings)` connect `menu item (30)` to `Another language (Go, Rust, Java/Kotlin, C++, C#/F (125)`, `Memory, continuous learning and docs/skills govern (37)`, `Databases and SQL (Postgres, MySQL, Redis, ClickHo (33)`, `Crypto, DeFi, trading and prediction markets (30)`, `work-cli (modules left out) (27)`, `rule (13)`, `rule (7)`, `rule (6)`, `agent (5)`, `agent (5)`, `agent (2)`, `agent (2)`, `agent (2)`, `agent (2)`, `command (2)`, `command (2)`, `command (2)`, `command (2)`, `command (2)`, `rule (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`?**
-  _High betweenness centrality (0.105) - this node is a cross-community bridge._
-- **Why does `occasion: Quality, testing and engineering process (what superpowers already covers) [qualidade testes TDD revisão processo engenharia superpowers provador verificação]` connect `Quality, testing and engineering process (what sup (61)` to `Another language (Go, Rust, Java/Kotlin, C++, C#/F (125)`, `Networking, homelab and office infrastructure (30)`, `agent (5)`, `agent (5)`, `rule (2)`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Why does `menu Rules: common/performance` connect `rule (2)` to `menu item (30)`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Why does `already on the menu (what the adoption plan brings)` connect `menu item (13)` to `rule (62)`, `Memory, continuous learning and docs/skills govern (37)`, `Databases and SQL (Postgres, MySQL, Redis, ClickHo (33)`, `Crypto, DeFi, trading and prediction markets (30)`, `rule (13)`, `rule (7)`, `rule (6)`, `agent (5)`, `agent (5)`, `agent (2)`, `agent (2)`, `agent (2)`, `agent (2)`, `agent (2)`, `agent (2)`, `agent (2)`, `command (2)`, `command (2)`, `command (2)`, `command (2)`, `command (2)`, `rule (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`, `skill (2)`?**
+  _High betweenness centrality (0.104) - this node is a cross-community bridge._
+- **Why does `occasion: Quality, testing and engineering process (what superpowers already covers) [qualidade testes TDD revisão processo engenharia superpowers provador verificação]` connect `Quality, testing and engineering process (what sup (61)` to `rule (2)`, `rule (62)`, `Networking, homelab and office infrastructure (30)`, `agent (5)`, `agent (5)`?**
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
+- **Why does `menu Rules: common/performance` connect `rule (2)` to `menu item (13)`?**
+  _High betweenness centrality (0.047) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `occasion: Another language (Go, Rust, Java/Kotlin, C++, C#/F#, PHP, Ruby, Perl, Swift, Bengali…) [outra linguagem Go Rust Java Kotlin C++ C# F# PHP Ruby Perl Swift Bengali revisor de código]` (e.g. with `role: Cook (Cozinheiro) [cozinheiro executor executar tarefa implementação]` and `role: Station tasters (Provadores de estação) [provadores de estação checklist stack linguagem]`) actually correct?**
   _`occasion: Another language (Go, Rust, Java/Kotlin, C++, C#/F#, PHP, Ruby, Perl, Swift, Bengali…) [outra linguagem Go Rust Java Kotlin C++ C# F# PHP Ruby Perl Swift Bengali revisor de código]` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 2 inferred relationships involving `occasion: ECC itself (installation, scripts, manifests, guides, Node hooks) [o próprio ECC instalação scripts manifests guias hooks Node]` (e.g. with `role: Chef [chef planejador plano planejar tarefa]` and `role: Storekeeper (Almoxarife) [almoxarife auditoria mensal skills config regras]`) actually correct?**

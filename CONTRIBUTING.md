@@ -43,7 +43,9 @@ This repository is public. Before pushing, make sure the diff contains no person
 e-mail addresses, tokens, or names of private projects/clients. `tests/test_no_private_data.py`
 checks generic patterns; if you maintain a fork with your own private terms, put them in a
 local `.private-denylist` file (one term per line, git-ignored) and the same test will check
-them too — the list itself never gets committed.
+them too — the list itself never gets committed. With
+`KITCHEN_REQUIRE_DENYLIST=1` a missing or empty list fails instead of being skipped: set it in
+the pre-push hook of that clone.
 
 ## Changing a skill
 
