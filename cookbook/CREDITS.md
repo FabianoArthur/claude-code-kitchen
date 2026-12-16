@@ -16,13 +16,6 @@ its agents, commands, skills, rules, scripts and hooks. `COOKBOOK.md` and the gr
 items by occasion. The ECC source itself is **not** vendored here: `fetch_pantry.sh` downloads
 it, pinned to the commit above, into the git-ignored `pantry/` folder.
 
-## work-cli
-
-- Repository: `TrussInt/work-cli`, v0.6.1. It is a **private** repository: we analyzed it and
-  borrowed ideas only (fleet scheduling, worker selection, slots for heavy commands). **No code
-  from it is included.** `fetch_pantry.sh` fetches it only for people who already have access,
-  and skips it otherwise.
-
 ## What is ours
 
 - The occasion-based organization of the catalog (`COOKBOOK.md`), the pt-BR search synonyms, the
@@ -30,7 +23,7 @@ it, pinned to the commit above, into the git-ignored `pantry/` folder.
   `fetch_pantry.sh`.
 - The `cookbook` skill (`skills/cookbook/`).
 - The analysis documents in [`docs/`](../docs/): the kitchen brigade and adoption plan
-  (`ecc-adoption-plan.md`), the work-cli plan (`work-cli-adoption-plan.md`) and the review of
+  (`ecc-adoption-plan.md`) and the review of
   ECC's agents, commands, rules, hooks, memory, security and skills (`docs/ecc/`). They record
   our own decisions about what to adopt, adapt or ignore.
 

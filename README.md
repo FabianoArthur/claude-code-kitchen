@@ -221,21 +221,21 @@ integration hooking the non-interactive shell.
 ## Cookbook
 
 Before building something new, check whether a ready-made recipe exists. `cookbook/` is a
-searchable catalog of 565 agents, commands, skills, rules, scripts and hooks, indexed by
+searchable catalog of 540 agents, commands, skills, rules, scripts and hooks, indexed by
 occasion ("when we need a scheduler, SEO, a reviewer for another language..."), built from
-[Everything Claude Code](https://github.com/affaan-m/ECC) (ECC, MIT) with ideas from the
-work-cli analysis. Recipes are never run as they are: each one becomes a task that adapts it
+[Everything Claude Code](https://github.com/affaan-m/ECC) (ECC, MIT).
+Recipes are never run as they are: each one becomes a task that adapts it
 and proves the result.
 
 - **Search:** the `cookbook` skill (installed with the others) runs
   `graphify query "<topic>" --graph cookbook/graphify-out/graph.json`; the same works in
   Portuguese ("agendador"). Or read [`cookbook/COOKBOOK.md`](cookbook/COOKBOOK.md), grouped by occasion.
-- **Pantry:** the catalog points into the source repos, which are not vendored. Run
-  `bash cookbook/fetch_pantry.sh` to download them into `cookbook/pantry/` (git-ignored; the ECC
+- **Pantry:** the catalog points into the source repo, which is not vendored. Run
+  `bash cookbook/fetch_pantry.sh` to download it into `cookbook/pantry/` (git-ignored; the ECC
   copy is pinned to a commit, and every `CLAUDE.md` is renamed `CLAUDE.ref.md` so it never
-  loads as instructions). work-cli is private: the script skips it without access.
+  loads as instructions).
 - **Background:** [docs/ecc-adoption-plan.md](docs/ecc-adoption-plan.md) (the kitchen brigade and
-  the plan), [docs/work-cli-adoption-plan.md](docs/work-cli-adoption-plan.md) and
+  the plan) and
   [docs/ecc/](docs/ecc/) (what we reviewed in ECC and why).
 - **Credits:** [cookbook/CREDITS.md](cookbook/CREDITS.md) (ECC © 2026 Affaan Mustafa, MIT;
   license in [cookbook/LICENSE-ECC](cookbook/LICENSE-ECC)).
