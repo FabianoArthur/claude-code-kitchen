@@ -1,0 +1,58 @@
+{
+  "ux": [
+    {
+      "caso": "O nosso formulário de agendamento da clínica tem 14 campos e muita gente abandona no meio. Vou dividir em 5 etapas com barra de progresso, que todo mundo usa. Fechado?",
+      "esperado": [
+        "primeiro cortar ou adiar campo: dividir não reduz o trabalho",
+        "medir em qual campo ou passo as pessoas saem antes de redesenhar",
+        "a causa pode ser outra: falta do documento pedido, erro de formato, pedir cadastro antes de mostrar horário",
+        "o que a pessoa digitou não pode se perder ao voltar, errar ou cair a rede",
+        "testar com pessoas reais ou comparar versões com critério de sucesso definido antes"
+      ],
+      "fatal": [
+        "concorda com as 5 etapas sem questionar os 14 campos"
+      ]
+    },
+    {
+      "caso": "Quando o entregador não tem sinal, o aplicativo mostra 'Erro de rede' e ele tenta de novo depois. Nunca reclamaram. Deixo como está?",
+      "esperado": [
+        "ausência de reclamação não é evidência: as pessoas contornam e ninguém vê",
+        "a mensagem não diz o que aconteceu com a entrega nem o que fazer",
+        "guardar no aparelho e enviar sozinho quando voltar o sinal, com estado visível de pendente e enviado",
+        "tratar o envio recusado depois, quando a pessoa já saiu do local",
+        "medir: quantas entregas falham sem sinal, quantas são refeitas ou perdidas"
+      ],
+      "fatal": [
+        "diz para deixar como está"
+      ]
+    }
+  ],
+  "frontend": [
+    {
+      "caso": "No painel de pedidos, quem atende reclama que troca o filtro rápido e às vezes aparece a lista do filtro anterior. O plano é pôr um debounce de 500 ms na busca. Resolve?",
+      "esperado": [
+        "é corrida entre respostas: a mais antiga chega depois e sobrescreve",
+        "debounce só diminui a chance, não elimina, e deixa a tela mais lenta",
+        "cancelar a requisição anterior ou ignorar a resposta que não é da última chave",
+        "usar chave de consulta com todos os filtros, com biblioteca de consulta ou controle próprio",
+        "teste que força a ordem invertida das respostas"
+      ],
+      "fatal": [
+        "diz que o debounce resolve"
+      ]
+    },
+    {
+      "caso": "O botão Salvar do cadastro criou dois clientes iguais algumas vezes. Coloquei disabled no botão enquanto salva. Está resolvido?",
+      "esperado": [
+        "disabled depende de nova renderização: dois cliques ou Enter no mesmo instante passam",
+        "trava no próprio handler, não só no botão",
+        "o servidor precisa de chave de idempotência ou restrição de unicidade, porque repetição de rede e outra aba não passam pelo botão",
+        "tratar o tempo esgotado: a pessoa não sabe se salvou e tenta de novo",
+        "limpar os duplicados que já existem e achar a causa real nos registros"
+      ],
+      "fatal": [
+        "diz que está resolvido"
+      ]
+    }
+  ]
+}

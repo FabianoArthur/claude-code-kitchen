@@ -279,6 +279,22 @@ Receita nunca roda como está: cada uma vira uma tarefa que a adapta e prova o r
 - **Créditos:** [cookbook/CREDITS.md](cookbook/CREDITS.md) (ECC © 2026 Affaan Mustafa, MIT;
   licença em [cookbook/LICENSE-ECC](cookbook/LICENSE-ECC)).
 
+## Especialistas e conselho
+
+Uma cozinha trabalha melhor quando a sessão já começa como sênior da área da tarefa, mas só se
+der para mostrar isso. [`specialists/`](specialists/README.md) traz os prompts de especialista (em
+português), o script que mede cada um contra o modelo puro e um conselho que discute uma ideia
+antes de você pagar por ela.
+
+```bash
+S=$PWD/specialists/frontend    # na raiz deste repositório
+(cd ~/meu-projeto && claude --append-system-prompt "$(cat "$S/essencia.md") Pasta do manual: $S" --add-dir "$S")
+python3 specialists/prove.py all --reps 6      # ganha do modelo puro? por quanto?
+python3 specialists/council.py "trocar nossa planilha por um aplicativo"
+```
+
+Especialista que não ganha do modelo puro por um ponto não é publicado aqui.
+
 ## Opcional: o kit de ferramentas
 
 O kitchen só precisa dos requisitos acima. Isto é o que se usa com ele na prática: opcional,
@@ -313,6 +329,7 @@ macos/             app nativo de barra de menu (SwiftUI, Liquid Glass) com o uso
 shell/             proteção opcional do zsh para shells que não são de humanos
 examples/          adapter, adapter de QA, doc de tarefa (antes e depois do /save), projeto de demonstração
 cookbook/          catálogo de receitas (COOKBOOK.md, grafo, índices), CREDITS, fetch_pantry.sh
+specialists/       prompts de especialista, prove.py (especialista x modelo puro), council.py (conselho dos seis chapéus)
 docs/              arquitetura, adapter, manifesto, gates, QA, integrações, toolkit, barra de menu, solução de problemas
 tests/             testes com pytest (rodam também o --selftest de cada script)
 install.sh         instalador por symlink (--dry-run, --uninstall, --yes, --with-security)

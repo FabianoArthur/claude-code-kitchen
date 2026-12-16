@@ -8,6 +8,12 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- Specialists and council: `specialists/` has specialist prompts in Portuguese (a short essence
+  plus a manual read by heading), `prove.py`, which measures each one against the plain model on
+  the same cases and reports the gain, and `council.py`, a six-hats council whose advisers answer
+  without seeing each other, confront the two furthest positions and close with a summary that
+  weighs arguments, not votes. Both scripts are stdlib-only, with an offline `--selftest`.
+
 - Cookbook: `cookbook/` is a searchable catalog of 540 ready-made recipes (agents, commands,
   skills, rules, scripts, hooks) indexed by occasion, with a queryable graph
   (`graphify-out/`, English and pt-BR search terms) and the scripts that rebuild it
